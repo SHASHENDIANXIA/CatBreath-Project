@@ -1,0 +1,7 @@
+{
+  "name": "Copy of CatBreath",
+  "description": "A minimalist, AI-powered health tracking app for cats, specifically designed to monitor and analyze respiratory health through breath monitoring.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
